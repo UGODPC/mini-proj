@@ -110,5 +110,14 @@ mini-proj/
   * Analyse approfondie des consignes du mini-projet (`consigne/Rendu de mini projet.pdf`).
   * Confirmation de la contrainte stricte : **Modèle mathématique / statistique HORS Machine Learning**.
   * Choix validé de la thématique : **Base Nationale IRVE (Infrastructures de Recharge pour Véhicules Électriques)**.
-  * Formalisation mathématique : Couplage **TOPSIS** (Aide à la décision multicritère) + **PLNE** (Optimisation sac à dos budgétaire).
+  * Formalisation mathématique : Couplage **TOPSIS** (Aide à la décision multicritère) + **PLNE** (Optimisation sac à dos budgétaire avec solveur HiGHS).
   * Création de la documentation et du journal de bord (`DOCUMENTATION.md`).
+  * Téléchargement de la base consolidée officielle (181 456 points de recharge, ~130 Mo).
+  * Configuration de `.gitignore` et `.gitkeep` pour respecter la limite des 100 Mo de GitHub.
+  * Mise en place de l'environnement virtuel `.venv` et installation des dépendances.
+  * Nettoyage des données et agrégation communale (`src/data_loader.py`).
+  * Analyse exploratoire des données (EDA) et génération des 4 figures du rapport (`src/eda.py` -> `report/figures/`).
+  * Implémentation du moteur multicritère TOPSIS normalisé vectoriellement (`src/topsis.py`).
+  * Implémentation du solveur d'optimisation linéaire en nombres entiers HiGHS (`src/optimizer.py`).
+  * Création de l'application interactive de démonstration live (`app.py` sous Streamlit).
+  * Rédaction complète de la première version du rapport de projet (`report/RAPPORT_PROJET.md`).
